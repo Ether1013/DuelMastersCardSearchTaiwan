@@ -3831,11 +3831,6 @@
 			closeToolbarMenus();
 			document.getElementById('btn-search')?.click();
 			showToast(`✅ 牌組 ${targetCode} ${isEditing ? '已更新' : '已新增'}`);
-
-			trackFeature('匯入牌組', {
-				total_items: setCardList.length,
-				deck_content: setCardList.map(({ count, name }) => `${count}x ${name}`)
-			});
 		});
 		
 		// 字表依 Unicode Unihan 17.0 整理，排除繁中與日文字集的共用字。
