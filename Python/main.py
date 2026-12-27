@@ -385,7 +385,7 @@ DATA_NAME_MAP = {
     "patch_setlist": "商品補丁資料"
 }
 
-LATEST_SET_CODES = ["NET-096","NET-095","DM26-RP4", "DM26-BD1"]
+LATEST_SET_CODES = ["DM26-RP4", "DM26-BD1","NET-096","NET-095"]
 
 # 結構設計：
 
